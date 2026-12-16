@@ -1,0 +1,16 @@
+# DRCR Protocol T data: the DRCR terms forbid redistribution.
+# Download it yourself (see equipoise/README.md) and keep it out of Git.
+/Protocol_T/
+/protocolT_analysis.csv
+equipoise/data/raw/
+
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+install_log.txt
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
