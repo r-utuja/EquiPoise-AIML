@@ -4,9 +4,6 @@
 
 > ⚠️ Research prototype built for a college AIML project. **Not for clinical use.**
 
-<!-- SCREENSHOTS: add the Streamlit patient view (per-drug predictions + recommendation) and one SHAP explanation -->
-<p align="center"><i>Screenshots coming soon</i></p>
-
 ---
 
 ## The problem
@@ -116,4 +113,8 @@ equipoise/
 
 ## Team
 
-Built as a team AIML project by Rutuja Zawar, Anushree and Poornima Surve.
+Built together as a team AIML project, with everyone contributing across the pipeline, models and app.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
