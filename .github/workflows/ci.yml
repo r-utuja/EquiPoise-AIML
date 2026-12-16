@@ -24,7 +24,8 @@ jobs:
       - name: Install (CPU-only torch)
         run: |
           python -m pip install --upgrade pip
-          pip install -e ".[dev,app]" --extra-index-url https://download.pytorch.org/whl/cpu
+          # Evidently (drift monitoring) does not support pandas 3 yet; requirements.txt pins pandas 2.3.3.
+          pip install -e ".[dev,app]" "pandas<3" --extra-index-url https://download.pytorch.org/whl/cpu
 
       - name: Ruff
         run: ruff check .
